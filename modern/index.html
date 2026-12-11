@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Modern Hair &amp; Nail Beauty Salon — Avenue U, Brooklyn (Demo Concept)</title>
-<meta name="description" content="Demo concept: hair and nail salon on Avenue U in Marine Park, Brooklyn. Call (718) 581-8120.">
+<meta name="description" content="Demo concept: Avenue U, Brooklyn 11234. Call (718) 581-8120.">
 <meta name="robots" content="noindex">
 <style>
-:root{--brand:#8e3a73;--brand-d:#4a1b3d;--accent:#e8a0bf;--accent-d:#b8648a;--ink:#14171c;--bg:#fbf7fa;--card:#ffffff;--muted:#5b6472;--line:#e1e5ea;--hero-a:#4a1b3d;--hero-b:#8e3a73;--on-accent:#3b0f2d}
+:root{--brand:#6b46c1;--brand-d:#241442;--accent:#ff7eb6;--accent-d:#c2417f;--ink:#14171c;--bg:#f7f8fa;--card:#ffffff;--muted:#5b6472;--line:#e1e5ea;--hero-a:#241442;--hero-b:#5a3a9a;--on-accent:#3a0020}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -26,11 +26,11 @@ header.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);bac
 .btn svg{font-size:20px}
 .btn-call{background:var(--accent);color:var(--on-accent);box-shadow:0 6px 18px -6px var(--accent-d)}
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-.btn-brand{background:var(--brand);color:#fff}
+.btn-brand{background:var(--brand);color:#fff}.btn-call{color:var(--on-accent)}
 .btn-sm{padding:10px 16px;font-size:15px}
 .hero{background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:#fff;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.14),transparent 45%),radial-gradient(circle at 10% 100%,rgba(255,255,255,.08),transparent 40%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,color-mix(in srgb,var(--hero-a) 90%,transparent) 0%,color-mix(in srgb,var(--hero-a) 68%,transparent) 50%,color-mix(in srgb,var(--hero-b) 22%,transparent) 100%)}.hero h1,.hero p.lead{text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600;margin-bottom:18px}
 .eyebrow svg{color:var(--accent)}
 .hero h1{font-size:clamp(32px,5.2vw,52px);line-height:1.08;letter-spacing:-.025em;font-weight:800}
@@ -114,82 +114,98 @@ footer .demo{font-size:12.5px;color:#8b92a1;max-width:520px}
  body{padding-bottom:72px}
  .nav .btn{display:none}
 }
+
+.hero-card .addr{margin-top:14px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+.hero-card .addr a{font-weight:700;color:var(--brand)}
+.hero-card .note{margin-top:10px}
+.hours div{gap:14px}.hours b{text-align:right}
+.gallery{display:grid;gap:14px;margin-top:30px;grid-template-columns:repeat(3,1fr)}
+.gallery.g2{grid-template-columns:repeat(2,1fr)}.gallery.g4{grid-template-columns:repeat(4,1fr)}
+.gallery figure{position:relative;border-radius:16px;overflow:hidden;background:#dfe3e8;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;color:#fff;font-weight:700;font-size:14px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.btn-ghost{border-color:rgba(255,255,255,.7)}
+@media(max-width:860px){.gallery,.gallery.g4{grid-template-columns:repeat(2,1fr)}.gallery.g2{grid-template-columns:1fr 1fr}.hero:before{background:linear-gradient(180deg,color-mix(in srgb,var(--hero-a) 88%,transparent),color-mix(in srgb,var(--hero-a) 72%,transparent))}}
+@media(max-width:520px){.gallery,.gallery.g2,.gallery.g4{grid-template-columns:1fr}.gallery figure{aspect-ratio:3/2}}
 </style></head>
 <body>
 <div class="ribbon"><b>DEMO CONCEPT</b> — unofficial redesign idea, not Modern Hair &amp; Nail Beauty Salon’s live website.</div>
 <header class="nav"><div class="wrap">
- <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></span><span>Modern Hair &amp; Nail Beauty Salon</span></a>
- <nav><a href="#services">Services</a><a href="#never-miss">Never miss a call</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+ <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></span><span>Modern Hair &amp; Nail Beauty Salon</span></a>
+ <nav><a href="#services">Services</a><a href="#gallery">Photos</a><a href="#never-miss">Never miss a call</a><a href="#contact">Visit</a></nav>
  <a class="btn btn-call btn-sm" href="tel:+17185818120"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> (718) 581-8120</a>
 </div></header>
 
 <main id="top">
-<div class="hero"><div class="wrap">
+<div class="hero">
+ <!-- PLACEHOLDER PHOTOS: all photos on this page are free-license stock photos (Pexels) of similar shops, NOT photos of Modern Hair &amp; Nail Beauty Salon.
+      Replace img/hero.jpg and img/g1..g3.jpg with real photos of the shop once it is a client. Credits: ../PHOTO-CREDITS.md -->
+ <img class="hero-bg" src="img/hero.jpg" alt="A stylish beauty salon with mirrors, styling chairs and a checkered floor. (stock photo placeholder)" fetchpriority="high">
+ <div class="wrap">
  <div>
-  <div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg> Avenue U · Marine Park · Brooklyn</div>
-  <h1>Hair &amp; nails on Avenue U, <em>open six days a week.</em></h1>
-  <p class="lead">A friendly neighborhood salon for hair and nails. Call to book — and if we’re with a client, you’ll get a text back right away.</p>
+  <div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Avenue U · Brooklyn</div>
+  <h1>Hair and nails on Avenue U, <em>done under one roof.</em></h1>
+  <p class="lead">Cuts, color, blowouts, manicures and pedicures at a neighborhood beauty salon. Call to book, or send a request.</p>
   <div class="cta">
    <a class="btn btn-call" href="tel:+17185818120"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (718) 581-8120</a>
-   <a class="btn btn-ghost" href="#contact">Request service</a>
+   <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Modern+Hair+%26+Nail+Beauty+Salon+4024+Avenue+U%2C+Brooklyn%2C+NY+11234" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Directions on Google Maps</a>
   </div>
-  <div class="badges"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg>Open Mon–Sat, evenings</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>Customers: “all the workers are so sweet”</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call to book</span></div>
+  <div class="badges"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>Hair &amp; nail services</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Avenue U, Brooklyn 11234</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg>Open six days a week</span></div>
  </div>
- <aside class="hero-card" aria-label="Rating and hours">
-  <h3>Salon hours</h3>
-  <div class="hours"><div><span>Monday – Saturday</span><b>9:30 AM – 7:30 PM</b></div><div><span>Sunday</span><b>Check with the salon</b></div></div>
+ <aside class="hero-card" aria-label="Hours and address">
+  <h3>Hours &amp; address</h3>
+  <div class="hours"><div><span>Monday – Saturday</span><b>9:30 AM – 7:30 PM</b></div><div><span>Sunday</span><b>Call to confirm</b></div></div>
+  <div class="addr"><b>Modern Hair &amp; Nail Beauty Salon</b><br>4024 Avenue U, Brooklyn, NY 11234<br><a href="tel:+17185818120">(718) 581-8120</a></div>
+  <p class="note">Per public listings. Confirm with the shop.</p>
  </aside>
 </div></div>
 
 <section id="services"><div class="wrap">
  <div class="kicker">What we do</div>
- <h2>Hair and nails, together</h2>
- <p class="sub">Service menu to be confirmed with the owner.</p>
- <div class="grid c3"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Hair services</h3><p>Cuts, styling and more — call to book.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Nail services</h3><p>Manicures, pedicures and nail care — call to book.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><h3>Easy booking</h3><p>Call or text-back to pick a time that works.</p></div></div>
+ <h2>Hair and nail services</h2>
+ <p class="sub">A concept service list based on typical hair &amp; nail salon work. The real list gets confirmed with the owner.</p>
+ <div class="grid c3"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm0 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm13-17-6 6 2 2 7-7V3z"/></svg></div><h3>Haircut &amp; style</h3><p>Trims, cuts and styling for women, men and kids.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div><h3>Color &amp; highlights</h3><p>Full color, highlights and touch-ups.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.18L12 21z"/></svg></div><h3>Blowout &amp; finish</h3><p>A polished blowout for the week or the weekend.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Manicure</h3><p>Classic and polish manicures.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C9 6.5 5 10 5 14a7 7 0 0 0 14 0c0-4-4-7.5-7-12z"/></svg></div><h3>Pedicure</h3><p>Pedicures with polish.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14v11z"/></svg></div><h3>Book ahead</h3><p>Call or text to hold your time.</p></div></div>
+</div></section>
+
+<section class="alt" id="gallery"><div class="wrap">
+ <div class="kicker">A look at the shop</div>
+ <h2>Photos that show your shop</h2>
+ <p class="sub">These are stock photos of similar shops, used as placeholders. Real photos of your shop go here.</p>
+ <div class="gallery g3"><figure><img src="img/g1.jpg" alt="A nail technician applying polish to a customer’s nails. (stock photo placeholder)" loading="lazy"><figcaption>Nails</figcaption></figure><figure><img src="img/g2.jpg" alt="A hairstylist styling a woman’s hair in a salon. (stock photo placeholder)" loading="lazy"><figcaption>Hair</figcaption></figure><figure><img src="img/g3.jpg" alt="Close-up of a manicure with a nail file. (stock photo placeholder)" loading="lazy"><figcaption>Manicure</figcaption></figure></div>
 </div></section>
 
 <section class="feature" id="never-miss"><div class="wrap">
  <div>
-  <div class="kicker">New · Never miss a customer</div>
-  <h2>With your hands full, the next client shouldn’t go elsewhere.</h2>
-  <p class="sub">Salon staff can’t pick up mid-service. Missed-call text-back replies to every missed caller within seconds, so they can book instead of calling the next salon.</p>
-  <ul><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div><b>Instant text-back</b><span>Missed a call? The caller gets a friendly text right away.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><div><b>Booking prompts</b><span>The reply can ask what service and what day they want.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></div><div><b>Never lose a caller</b><span>Callers get an answer even when the whole team is busy.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><div><b>Leads on your phone</b><span>Name, number and what they want — as a text.</span></div></li></ul>
+  <div class="kicker">New · Never miss a booking</div>
+  <h2>Mid-service and can’t answer? The caller still gets an answer.</h2>
+  <p class="sub">A salon can’t answer with color on a client’s head. Missed-call text-back lets the caller book instead of calling the next salon.</p>
+  <ul><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div><b>Instant text-back</b><span>Missed a call? The caller gets a text right away.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14v11z"/></svg></div><div><b>Booking replies</b><span>Callers reply with the day and service they want.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><div><b>After-hours answer</b><span>Evening callers hear back instead of reaching nothing.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><div><b>Leads on your phone</b><span>Name, number and the service, as a text.</span></div></li></ul>
  </div>
  <div class="phone" role="img" aria-label="Sample text message conversation after a missed call"><div class="screen">
-  <div class="top">Modern Hair &amp; Nail Beauty Salon</div>
-  <div class="missed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Missed call · Sat 2:15 PM</div>
-  <div class="bub biz">Hi, this is Modern Hair &amp; Nail — sorry we missed your call! Hair or nails, and what day works for you?</div><div class="bub me">Nails please, Saturday afternoon</div><div class="bub biz">Thanks — we’ll text you back shortly to confirm a time. We’re open until 7:30 PM Saturday.</div>
+  <div class="top">Modern Hair &amp; Nail</div>
+  <div class="missed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Missed call · Fri 4:15 PM</div>
+  <div class="bub biz">Hi, this is Modern Hair &amp; Nail — sorry we missed your call! Looking to book?</div><div class="bub me">Yes, a manicure and a blowout tomorrow afternoon</div><div class="bub biz">Got it! Tomorrow we open at 9:30 AM. What time works for you?</div>
   <div class="tag">Sample conversation (illustration)</div>
  </div></div>
 </div></section>
 
-<section class="alt reviews" id="reviews"><div class="wrap">
- <div class="kicker">What customers say</div>
- <h2>Real customer reviews</h2>
- <p class="sub">Quotes are copied word-for-word from public reviews on a business listing (month shown).</p>
- <div class="grid c3"><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“Great service. Great job. I will definitely come back 👍”</blockquote><div class="who">Customer review · Aug 2025 · Loc8NearMe listing</div></div><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“Have been going to Selina for nail. She is amazing. Very kind lady.”</blockquote><div class="who">Customer review · Apr 2025 · Loc8NearMe listing</div></div><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“Love this place and all the workers are so sweet ❤️”</blockquote><div class="who">Customer review · Mar 2025 · Loc8NearMe listing</div></div></div>
-</div></section>
-
 <section id="contact"><div class="wrap form-wrap">
  <div>
-  <div class="kicker">Get in touch</div>
-  <h2>Need a hand? Call or send a request.</h2>
-  <p class="sub">Call to book. 4024 Avenue U, Brooklyn.</p>
+  <div class="kicker">Visit or call</div>
+  <h2>Come by, call, or send a request.</h2>
+  <p class="sub">Avenue U, Brooklyn 11234.</p>
   <div class="info-list">
    <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></div><p><b>Call</b><span><a href="tel:+17185818120">(718) 581-8120</a></span></p></div>
-   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg></div><p><b>Shop</b><span>4024 Avenue U, Brooklyn, NY 11234</span></p></div>
+   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><p><b>Shop</b><span>4024 Avenue U, Brooklyn, NY 11234 · <a href="https://www.google.com/maps/search/?api=1&amp;query=Modern+Hair+%26+Nail+Beauty+Salon+4024+Avenue+U%2C+Brooklyn%2C+NY+11234" target="_blank" rel="noopener">Open in Google Maps</a></span></p></div>
    <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><p><b>Hours</b><span>Mon–Sat 9:30 AM–7:30 PM (per public listings; confirm with the salon).</span></p></div>
   </div>
  </div>
  <form class="mock" id="mock" autocomplete="off">
   <label>Your name<input type="text" placeholder="Full name"></label>
-  <div class="two">
-   <label>Mobile phone<input type="tel" placeholder="(555) 555-5555"></label>
-   <label>ZIP code<input type="text" inputmode="numeric" placeholder="112__"></label>
-  </div>
-  <label>What do you need?<select><option>Hair</option><option>Nails</option><option>Hair + nails</option><option>Not sure</option></select></label>
-  <label>Tell us what’s going on<textarea rows="3" placeholder="A few words is fine"></textarea></label>
-  <button class="btn btn-brand" type="submit">Request service</button>
+  <label>Mobile phone<input type="tel" placeholder="(555) 555-5555"></label>
+  <label>What do you need?<select><option>Haircut</option><option>Color</option><option>Blowout</option><option>Manicure</option><option>Pedicure</option><option>Not sure</option></select></label>
+  <label>Tell us a little more<textarea rows="3" placeholder="A few words is fine"></textarea></label>
+  <button class="btn btn-brand" type="submit">Request a booking</button>
   <div class="demo-msg" id="demo-msg">Demo only — this form is not connected to anything. Please call (718) 581-8120.</div>
   <p class="note">Concept form for demonstration. Nothing you type here is sent or stored.</p>
  </form>
@@ -198,7 +214,7 @@ footer .demo{font-size:12.5px;color:#8b92a1;max-width:520px}
 
 <footer><div class="wrap">
  <div><strong>Modern Hair &amp; Nail Beauty Salon</strong><br>4024 Avenue U, Brooklyn, NY 11234 · <a href="tel:+17185818120">(718) 581-8120</a></div>
- <div class="demo">Demo concept prepared by Saul Almonte. Business details and review quotes are from public sources (public business listings: Loc8NearMe, Chamber of Commerce, Fresha) and are subject to confirmation by the owner. This is not the official website of Modern Hair &amp; Nail Beauty Salon.</div>
+ <div class="demo">Demo concept prepared by Saul Almonte. Not the official website of Modern Hair &amp; Nail Beauty Salon; the business has not endorsed it. Name, address, phone and hours are from public business listings and must be confirmed by the owner. Photos are stock placeholders.</div>
 </div></footer>
 <div class="callbar"><a class="btn btn-call" href="tel:+17185818120"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (718) 581-8120</a></div>
 <script>document.getElementById('mock').addEventListener('submit',function(e){e.preventDefault();document.getElementById('demo-msg').style.display='block';});</script>

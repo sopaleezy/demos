@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Otto Motor Works — Auto Repair on Utica Ave, Brooklyn (Demo Concept)</title>
-<meta name="description" content="Demo concept: honest auto repair on Utica Ave in Brooklyn 11234. Call (347) 554-8460.">
+<meta name="description" content="Demo concept: Utica Ave, Brooklyn 11234. Call (347) 554-8460.">
 <meta name="robots" content="noindex">
 <style>
 :root{--brand:#c1121f;--brand-d:#1b1f27;--accent:#ffb703;--accent-d:#c88a00;--ink:#14171c;--bg:#f7f8fa;--card:#ffffff;--muted:#5b6472;--line:#e1e5ea;--hero-a:#1b1f27;--hero-b:#3b4252;--on-accent:#201500}
@@ -26,11 +26,11 @@ header.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);bac
 .btn svg{font-size:20px}
 .btn-call{background:var(--accent);color:var(--on-accent);box-shadow:0 6px 18px -6px var(--accent-d)}
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-.btn-brand{background:var(--brand);color:#fff}
+.btn-brand{background:var(--brand);color:#fff}.btn-call{color:var(--on-accent)}
 .btn-sm{padding:10px 16px;font-size:15px}
 .hero{background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:#fff;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.14),transparent 45%),radial-gradient(circle at 10% 100%,rgba(255,255,255,.08),transparent 40%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,color-mix(in srgb,var(--hero-a) 90%,transparent) 0%,color-mix(in srgb,var(--hero-a) 68%,transparent) 50%,color-mix(in srgb,var(--hero-b) 22%,transparent) 100%)}.hero h1,.hero p.lead{text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600;margin-bottom:18px}
 .eyebrow svg{color:var(--accent)}
 .hero h1{font-size:clamp(32px,5.2vw,52px);line-height:1.08;letter-spacing:-.025em;font-weight:800}
@@ -114,46 +114,72 @@ footer .demo{font-size:12.5px;color:#8b92a1;max-width:520px}
  body{padding-bottom:72px}
  .nav .btn{display:none}
 }
+
+.hero-card .addr{margin-top:14px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+.hero-card .addr a{font-weight:700;color:var(--brand)}
+.hero-card .note{margin-top:10px}
+.hours div{gap:14px}.hours b{text-align:right}
+.gallery{display:grid;gap:14px;margin-top:30px;grid-template-columns:repeat(3,1fr)}
+.gallery.g2{grid-template-columns:repeat(2,1fr)}.gallery.g4{grid-template-columns:repeat(4,1fr)}
+.gallery figure{position:relative;border-radius:16px;overflow:hidden;background:#dfe3e8;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;color:#fff;font-weight:700;font-size:14px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.btn-ghost{border-color:rgba(255,255,255,.7)}
+@media(max-width:860px){.gallery,.gallery.g4{grid-template-columns:repeat(2,1fr)}.gallery.g2{grid-template-columns:1fr 1fr}.hero:before{background:linear-gradient(180deg,color-mix(in srgb,var(--hero-a) 88%,transparent),color-mix(in srgb,var(--hero-a) 72%,transparent))}}
+@media(max-width:520px){.gallery,.gallery.g2,.gallery.g4{grid-template-columns:1fr}.gallery figure{aspect-ratio:3/2}}
 </style></head>
 <body>
 <div class="ribbon"><b>DEMO CONCEPT</b> — unofficial redesign idea, not Otto Motor Works’s live website.</div>
 <header class="nav"><div class="wrap">
  <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4h-2v1.5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1V17H8v1.5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V17H3v-4a2 2 0 0 1 2-2zm3.1-4-1 3h9.8l-1-3zM6.5 14a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm11 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></span><span>Otto Motor Works</span></a>
- <nav><a href="#services">Services</a><a href="#never-miss">Never miss a call</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+ <nav><a href="#services">Services</a><a href="#gallery">Photos</a><a href="#never-miss">Never miss a call</a><a href="#contact">Visit</a></nav>
  <a class="btn btn-call btn-sm" href="tel:+13475548460"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> (347) 554-8460</a>
 </div></header>
 
 <main id="top">
-<div class="hero"><div class="wrap">
+<div class="hero">
+ <!-- PLACEHOLDER PHOTOS: all photos on this page are free-license stock photos (Pexels) of similar shops, NOT photos of Otto Motor Works.
+      Replace img/hero.jpg and img/g1..g3.jpg with real photos of the shop once it is a client. Credits: ../PHOTO-CREDITS.md -->
+ <img class="hero-bg" src="img/hero.jpg" alt="Inside a bright auto repair shop with a car raised on a hydraulic lift. (stock photo placeholder)" fetchpriority="high">
+ <div class="wrap">
  <div>
-  <div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg> Utica Ave · Marine Park / Flatlands · Brooklyn</div>
-  <h1>Honest auto repair on Utica Ave, <em>explained before the work starts.</em></h1>
-  <p class="lead">Repairs, maintenance and inspections for your car — with a clear explanation and price up front. Call the shop, or send a request and we’ll get back to you.</p>
+  <div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Utica Ave · Marine Park / Flatlands · Brooklyn</div>
+  <h1>Utica Ave auto repair, <em>from the check-engine light to routine upkeep.</em></h1>
+  <p class="lead">Diagnostics, brakes, tires, oil changes and everyday repairs for Brooklyn drivers. Call the shop, or send a request and the shop gets back to you.</p>
   <div class="cta">
    <a class="btn btn-call" href="tel:+13475548460"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (347) 554-8460</a>
-   <a class="btn btn-ghost" href="#contact">Request service</a>
+   <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Otto+Motor+Works+1832+Utica+Ave%2C+Brooklyn%2C+NY+11234" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Directions on Google Maps</a>
   </div>
-  <div class="badges"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>4.8★ · 95 Google reviews</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg>Open Mon–Sat</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg>Serving Brooklyn since 2014</span></div>
+  <div class="badges"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg>Open Monday–Saturday</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Utica Ave, Brooklyn 11234</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call or request service online</span></div>
  </div>
- <aside class="hero-card" aria-label="Rating and hours">
-  <h3>Rated by customers on Google</h3><div class="rate"><div class="big">4.8</div><div><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><small>95 Google reviews (via aggregator)</small></div></div>
+ <aside class="hero-card" aria-label="Hours and address">
+  <h3>Hours &amp; address</h3>
   <div class="hours"><div><span>Monday – Friday</span><b>8:30 AM – 6:00 PM</b></div><div><span>Saturday</span><b>8:30 AM – 3:00 PM</b></div><div><span>Sunday</span><b>Closed</b></div></div>
+  <div class="addr"><b>Otto Motor Works</b><br>1832 Utica Ave, Brooklyn, NY 11234<br><a href="tel:+13475548460">(347) 554-8460</a></div>
+  <p class="note">Per public listings. Confirm with the shop.</p>
  </aside>
 </div></div>
 
 <section id="services"><div class="wrap">
  <div class="kicker">What we do</div>
- <h2>Repairs customers write about</h2>
- <p class="sub">Based on what customers mention in their public reviews.</p>
- <div class="grid c3"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 6.3a5.5 5.5 0 0 1-7 6.9L7 21a2.1 2.1 0 0 1-3-3l7.8-7.7a5.5 5.5 0 0 1 6.9-7l-3.4 3.4.6 2.7 2.7.6z"/></svg></div><h3>Car repair &amp; maintenance</h3><p>Everyday repairs and upkeep, with the process explained first.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div><h3>Electrical work</h3><p>Customers mention electrical repairs done right.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4h-2v1.5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1V17H8v1.5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V17H3v-4a2 2 0 0 1 2-2zm3.1-4-1 3h9.8l-1-3zM6.5 14a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm11 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></div><h3>Body &amp; bumper repair</h3><p>Bumper and other repairs handled by the owner.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><h3>Inspections</h3><p>Inspection and diagnosis before any work begins.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg></div><h3>Honest quotes</h3><p>“Straight forward/honest about what is needed in terms of priority repairs.”</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Repeat customers</h3><p>Drivers come back for years — some from Manhattan.</p></div></div>
+ <h2>Repairs and upkeep for everyday drivers</h2>
+ <p class="sub">A concept service list based on typical auto repair work. The real list gets confirmed with the owner.</p>
+ <div class="grid c3"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 6.3a5.5 5.5 0 0 1-7 6.9L7 21a2.1 2.1 0 0 1-3-3l7.8-7.7a5.5 5.5 0 0 1 6.9-7l-3.4 3.4.6 2.7 2.7.6z"/></svg></div><h3>Diagnostics &amp; check-engine light</h3><p>Find out what the warning light means before you spend a dollar on parts.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4h-2v1.5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1V17H8v1.5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V17H3v-4a2 2 0 0 1 2-2zm3.1-4-1 3h9.8l-1-3zM6.5 14a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm11 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg></div><h3>Brakes</h3><p>Pads, rotors and brake checks when the pedal feels off or the car squeals.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C9 6.5 5 10 5 14a7 7 0 0 0 14 0c0-4-4-7.5-7-12z"/></svg></div><h3>Oil change &amp; maintenance</h3><p>Oil, filters and fluids on a schedule that keeps the car out of trouble.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg></div><h3>Tires &amp; wheels</h3><p>Tire changes, rotations and wheel work.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div><h3>Battery &amp; electrical</h3><p>Slow start, dead battery or a flickering dash: tested and fixed.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><h3>Inspection &amp; body work</h3><p>Inspection prep, plus bumper and minor body repairs.</p></div></div>
+</div></section>
+
+<section class="alt" id="gallery"><div class="wrap">
+ <div class="kicker">A look at the shop</div>
+ <h2>Photos that show your shop</h2>
+ <p class="sub">These are stock photos of similar shops, used as placeholders. Real photos of your shop go here.</p>
+ <div class="gallery g3"><figure><img src="img/g1.jpg" alt="Close-up of a mechanic working under the hood of a car engine. (stock photo placeholder)" loading="lazy"><figcaption>Engine work</figcaption></figure><figure><img src="img/g2.jpg" alt="A mechanic changing a wheel on a car in a repair shop. (stock photo placeholder)" loading="lazy"><figcaption>Tires &amp; wheels</figcaption></figure><figure><img src="img/g3.jpg" alt="Cars raised on lifts inside a well-lit repair garage. (stock photo placeholder)" loading="lazy"><figcaption>Service bays</figcaption></figure></div>
 </div></section>
 
 <section class="feature" id="never-miss"><div class="wrap">
  <div>
   <div class="kicker">New · Never miss a customer</div>
   <h2>Under a car and can’t grab the phone? The caller still gets an answer.</h2>
-  <p class="sub">Mechanics can’t answer the phone with their hands in an engine. Missed-call text-back replies to every missed caller within seconds, so they don’t just call the next shop.</p>
-  <ul><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div><b>Instant text-back</b><span>Missed a call? The caller gets a friendly text right away.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><div><b>After-hours answer</b><span>Sat after 3 PM and all day Sunday, callers hear back instead of reaching nothing.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div><div><b>Urgent jobs first</b><span>“Car won’t start” texts get flagged so you return them first.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><div><b>Leads on your phone</b><span>Name, number and what the car needs — as a text.</span></div></li></ul>
+  <p class="sub">Mechanics can’t answer with their hands in an engine. Missed-call text-back replies to every missed caller within seconds, so they don’t just call the next shop.</p>
+  <ul><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div><b>Instant text-back</b><span>Missed a call? The caller gets a friendly text right away.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><div><b>After-hours answer</b><span>Saturday after 3 PM and all day Sunday, callers hear back instead of reaching nothing.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg></div><div><b>Urgent jobs first</b><span>“Car won’t start” texts get flagged so you return them first.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><div><b>Leads on your phone</b><span>Name, number and what the car needs, as a text.</span></div></li></ul>
  </div>
  <div class="phone" role="img" aria-label="Sample text message conversation after a missed call"><div class="screen">
   <div class="top">Otto Motor Works</div>
@@ -163,32 +189,22 @@ footer .demo{font-size:12.5px;color:#8b92a1;max-width:520px}
  </div></div>
 </div></section>
 
-<section class="alt reviews" id="reviews"><div class="wrap">
- <div class="kicker">What customers say</div>
- <h2>What customers say</h2>
- <p class="sub">Quotes are copied word-for-word from public reviews on a business listing (undated there).</p>
- <div class="grid c3"><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“Great and honest mechanics definitely recommend them”</blockquote><div class="who">Customer review · PreferredMechanic listing</div></div><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“Adam and his crew are kind, efficient and very straight forward/honest about what is needed in terms of priority repairs.”</blockquote><div class="who">Customer review · PreferredMechanic listing</div></div><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“I’ve been coming here for over 4 years for maintenance of my car and I’ve never been disappointed.”</blockquote><div class="who">Customer review · PreferredMechanic listing</div></div></div>
-</div></section>
-
 <section id="contact"><div class="wrap form-wrap">
  <div>
-  <div class="kicker">Get in touch</div>
-  <h2>Need a hand? Call or send a request.</h2>
-  <p class="sub">Call the shop or send a quick request. Utica Ave, Brooklyn 11234.</p>
+  <div class="kicker">Visit or call</div>
+  <h2>Come by, call, or send a request.</h2>
+  <p class="sub">Utica Ave, Brooklyn 11234.</p>
   <div class="info-list">
    <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></div><p><b>Call</b><span><a href="tel:+13475548460">(347) 554-8460</a></span></p></div>
-   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg></div><p><b>Shop</b><span>1832 Utica Ave, Brooklyn, NY 11234</span></p></div>
-   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><p><b>Hours</b><span>Mon–Fri 8:30 AM–6 PM · Sat 8:30 AM–3 PM · Closed Sunday (hours per public listings; confirm with the shop).</span></p></div>
+   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><p><b>Shop</b><span>1832 Utica Ave, Brooklyn, NY 11234 · <a href="https://www.google.com/maps/search/?api=1&amp;query=Otto+Motor+Works+1832+Utica+Ave%2C+Brooklyn%2C+NY+11234" target="_blank" rel="noopener">Open in Google Maps</a></span></p></div>
+   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><p><b>Hours</b><span>Mon–Fri 8:30 AM–6 PM · Sat 8:30 AM–3 PM · Closed Sunday</span></p></div>
   </div>
  </div>
  <form class="mock" id="mock" autocomplete="off">
   <label>Your name<input type="text" placeholder="Full name"></label>
-  <div class="two">
-   <label>Mobile phone<input type="tel" placeholder="(555) 555-5555"></label>
-   <label>ZIP code<input type="text" inputmode="numeric" placeholder="112__"></label>
-  </div>
-  <label>What do you need?<select><option>Repair / diagnosis</option><option>Maintenance</option><option>Inspection</option><option>Body / bumper</option><option>Electrical</option><option>Not sure</option></select></label>
-  <label>Tell us what’s going on<textarea rows="3" placeholder="A few words is fine"></textarea></label>
+  <label>Mobile phone<input type="tel" placeholder="(555) 555-5555"></label>
+  <label>What do you need?<select><option>Repair / diagnosis</option><option>Maintenance</option><option>Brakes</option><option>Tires</option><option>Battery / electrical</option><option>Not sure</option></select></label>
+  <label>Tell us a little more<textarea rows="3" placeholder="A few words is fine"></textarea></label>
   <button class="btn btn-brand" type="submit">Request service</button>
   <div class="demo-msg" id="demo-msg">Demo only — this form is not connected to anything. Please call (347) 554-8460.</div>
   <p class="note">Concept form for demonstration. Nothing you type here is sent or stored.</p>
@@ -198,7 +214,7 @@ footer .demo{font-size:12.5px;color:#8b92a1;max-width:520px}
 
 <footer><div class="wrap">
  <div><strong>Otto Motor Works</strong><br>1832 Utica Ave, Brooklyn, NY 11234 · <a href="tel:+13475548460">(347) 554-8460</a></div>
- <div class="demo">Demo concept prepared by Saul Almonte. Business details and review quotes are from public sources (public business listings: PreferredMechanic, Yably) and are subject to confirmation by the owner. This is not the official website of Otto Motor Works.</div>
+ <div class="demo">Demo concept prepared by Saul Almonte. Not the official website of Otto Motor Works; the business has not endorsed it. Name, address, phone and hours are from public business listings and must be confirmed by the owner. Photos are stock placeholders.</div>
 </div></footer>
 <div class="callbar"><a class="btn btn-call" href="tel:+13475548460"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (347) 554-8460</a></div>
 <script>document.getElementById('mock').addEventListener('submit',function(e){e.preventDefault();document.getElementById('demo-msg').style.display='block';});</script>

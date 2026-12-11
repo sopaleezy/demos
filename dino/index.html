@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dino’s Barber Shop — E 35th St, Brooklyn (Demo Concept)</title>
-<meta name="description" content="Demo concept: old-school barber on E 35th St in Marine Park / Flatlands, Brooklyn. Walk-ins welcome.">
+<title>Dino’s Barber Shop — Barber on E 35th St, Brooklyn (Demo Concept)</title>
+<meta name="description" content="Demo concept: E 35th St, Brooklyn 11234. Call (718) 787-0087.">
 <meta name="robots" content="noindex">
 <style>
-:root{--brand:#1f3a5f;--brand-d:#0e1b2e;--accent:#d4a24c;--accent-d:#9b7220;--ink:#14171c;--bg:#f6f7f9;--card:#ffffff;--muted:#5b6472;--line:#e1e5ea;--hero-a:#0e1b2e;--hero-b:#27496f;--on-accent:#241800}
+:root{--brand:#1f3a5f;--brand-d:#0f1d30;--accent:#e63946;--accent-d:#9c1c26;--ink:#14171c;--bg:#f7f8fa;--card:#ffffff;--muted:#5b6472;--line:#e1e5ea;--hero-a:#0f1d30;--hero-b:#2c4a73;--on-accent:#ffffff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -26,11 +26,11 @@ header.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);bac
 .btn svg{font-size:20px}
 .btn-call{background:var(--accent);color:var(--on-accent);box-shadow:0 6px 18px -6px var(--accent-d)}
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-.btn-brand{background:var(--brand);color:#fff}
+.btn-brand{background:var(--brand);color:#fff}.btn-call{color:var(--on-accent)}
 .btn-sm{padding:10px 16px;font-size:15px}
 .hero{background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:#fff;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.14),transparent 45%),radial-gradient(circle at 10% 100%,rgba(255,255,255,.08),transparent 40%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,color-mix(in srgb,var(--hero-a) 90%,transparent) 0%,color-mix(in srgb,var(--hero-a) 68%,transparent) 50%,color-mix(in srgb,var(--hero-b) 22%,transparent) 100%)}.hero h1,.hero p.lead{text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600;margin-bottom:18px}
 .eyebrow svg{color:var(--accent)}
 .hero h1{font-size:clamp(32px,5.2vw,52px);line-height:1.08;letter-spacing:-.025em;font-weight:800}
@@ -114,82 +114,98 @@ footer .demo{font-size:12.5px;color:#8b92a1;max-width:520px}
  body{padding-bottom:72px}
  .nav .btn{display:none}
 }
+
+.hero-card .addr{margin-top:14px;border-top:1px solid var(--line);padding-top:14px;font-size:14.5px}
+.hero-card .addr a{font-weight:700;color:var(--brand)}
+.hero-card .note{margin-top:10px}
+.hours div{gap:14px}.hours b{text-align:right}
+.gallery{display:grid;gap:14px;margin-top:30px;grid-template-columns:repeat(3,1fr)}
+.gallery.g2{grid-template-columns:repeat(2,1fr)}.gallery.g4{grid-template-columns:repeat(4,1fr)}
+.gallery figure{position:relative;border-radius:16px;overflow:hidden;background:#dfe3e8;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;color:#fff;font-weight:700;font-size:14px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.btn-ghost{border-color:rgba(255,255,255,.7)}
+@media(max-width:860px){.gallery,.gallery.g4{grid-template-columns:repeat(2,1fr)}.gallery.g2{grid-template-columns:1fr 1fr}.hero:before{background:linear-gradient(180deg,color-mix(in srgb,var(--hero-a) 88%,transparent),color-mix(in srgb,var(--hero-a) 72%,transparent))}}
+@media(max-width:520px){.gallery,.gallery.g2,.gallery.g4{grid-template-columns:1fr}.gallery figure{aspect-ratio:3/2}}
 </style></head>
 <body>
-<div class="ribbon"><b>DEMO CONCEPT</b> — unofficial redesign idea, not Dino’s Barber Shop’s live website.</div>
+<div class="ribbon"><b>DEMO CONCEPT</b> — unofficial redesign idea, not Dino&#x27;s Barber Shop’s live website.</div>
 <header class="nav"><div class="wrap">
- <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></span><span>Dino’s Barber Shop</span></a>
- <nav><a href="#services">Services</a><a href="#never-miss">Never miss a call</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+ <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm0 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm13-17-6 6 2 2 7-7V3z"/></svg></span><span>Dino&#x27;s Barber Shop</span></a>
+ <nav><a href="#services">Services</a><a href="#gallery">Photos</a><a href="#never-miss">Never miss a call</a><a href="#contact">Visit</a></nav>
  <a class="btn btn-call btn-sm" href="tel:+17187870087"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> (718) 787-0087</a>
 </div></header>
 
 <main id="top">
-<div class="hero"><div class="wrap">
+<div class="hero">
+ <!-- PLACEHOLDER PHOTOS: all photos on this page are free-license stock photos (Pexels) of similar shops, NOT photos of Dino&#x27;s Barber Shop.
+      Replace img/hero.jpg and img/g1..g3.jpg with real photos of the shop once it is a client. Credits: ../PHOTO-CREDITS.md -->
+ <img class="hero-bg" src="img/hero.jpg" alt="A barber shop interior with leather chairs, mirrors and vintage decor. (stock photo placeholder)" fetchpriority="high">
+ <div class="wrap">
  <div>
-  <div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg> E 35th St · Marine Park / Flatlands · Brooklyn</div>
+  <div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> E 35th St · Brooklyn</div>
   <h1>Old-school haircuts on E 35th St, <em>walk-ins welcome.</em></h1>
-  <p class="lead">Great, fast haircuts from a barber the neighborhood trusts. Open Tuesday to Saturday — and if the shop phone goes unanswered, you’ll get a text back.</p>
+  <p class="lead">Haircuts, shape-ups and beard trims in a neighborhood barber shop. Stop in, or call the shop.</p>
   <div class="cta">
    <a class="btn btn-call" href="tel:+17187870087"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (718) 787-0087</a>
-   <a class="btn btn-ghost" href="#contact">Request service</a>
+   <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Dino%27s+Barber+Shop+1706+E+35th+St%2C+Brooklyn%2C+NY+11234" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Directions on Google Maps</a>
   </div>
-  <div class="badges"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>“Master craftsman”</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg>Open Tue–Sat 9–7</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg>Walk-ins welcome</span></div>
+  <div class="badges"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm0 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm13-17-6 6 2 2 7-7V3z"/></svg>Cuts, shape-ups &amp; beard trims</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>E 35th St, Brooklyn 11234</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg>Tuesday–Saturday</span></div>
  </div>
- <aside class="hero-card" aria-label="Rating and hours">
-  <h3>Shop hours</h3>
-  <div class="hours"><div><span>Tuesday – Saturday</span><b>9:00 AM – 7:00 PM</b></div><div><span>Monday and Sunday</span><b>Closed</b></div></div>
+ <aside class="hero-card" aria-label="Hours and address">
+  <h3>Hours &amp; address</h3>
+  <div class="hours"><div><span>Tuesday – Saturday</span><b>9:00 AM – 7:00 PM</b></div><div><span>Sunday &amp; Monday</span><b>Closed</b></div></div>
+  <div class="addr"><b>Dino&#x27;s Barber Shop</b><br>1706 E 35th St, Brooklyn, NY 11234<br><a href="tel:+17187870087">(718) 787-0087</a></div>
+  <p class="note">Per public listings. Confirm with the shop.</p>
  </aside>
 </div></div>
 
 <section id="services"><div class="wrap">
  <div class="kicker">What we do</div>
- <h2>Haircuts, done right</h2>
- <p class="sub">Service menu to be confirmed with the owner.</p>
- <div class="grid c3"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><h3>Men’s haircuts</h3><p>Quick, careful cuts — customers bring their husbands and sons.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><h3>Beard trims</h3><p>Listed on public booking pages.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><h3>Walk-ins welcome</h3><p>Stop by during open hours.</p></div></div>
+ <h2>Haircuts and grooming</h2>
+ <p class="sub">A concept service list based on typical barber shop work. The real list gets confirmed with the owner.</p>
+ <div class="grid c3"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm0 12a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm13-17-6 6 2 2 7-7V3z"/></svg></div><h3>Haircut</h3><p>Classic and modern cuts, clippers or scissors.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div><h3>Fades</h3><p>Low, mid, high or skin: bring a photo.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><h3>Shape-up &amp; line-up</h3><p>Clean edges around the hairline.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C9 6.5 5 10 5 14a7 7 0 0 0 14 0c0-4-4-7.5-7-12z"/></svg></div><h3>Beard trim</h3><p>Shape and trim for a neat beard.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.18L12 21z"/></svg></div><h3>Kids’ cuts</h3><p>Patient, quick cuts for kids.</p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14v11z"/></svg></div><h3>Walk-ins welcome</h3><p>Stop in when you’re in the neighborhood.</p></div></div>
+</div></section>
+
+<section class="alt" id="gallery"><div class="wrap">
+ <div class="kicker">A look at the shop</div>
+ <h2>Photos that show your shop</h2>
+ <p class="sub">These are stock photos of similar shops, used as placeholders. Real photos of your shop go here.</p>
+ <div class="gallery g3"><figure><img src="img/g1.jpg" alt="A barber trimming a customer’s beard with a clipper. (stock photo placeholder)" loading="lazy"><figcaption>Beard trims</figcaption></figure><figure><img src="img/g2.jpg" alt="A barber trimming a beard with scissors and a comb. (stock photo placeholder)" loading="lazy"><figcaption>Detail work</figcaption></figure><figure><img src="img/g3.jpg" alt="A modern leather barber chair in a barber shop. (stock photo placeholder)" loading="lazy"><figcaption>The chair</figcaption></figure></div>
 </div></section>
 
 <section class="feature" id="never-miss"><div class="wrap">
  <div>
   <div class="kicker">New · Never miss a customer</div>
-  <h2>The shop phone goes to voicemail? The caller still gets a reply.</h2>
-  <p class="sub">A customer wrote that they wished the shop phone were “forwarded somewhere when the shop is closed.” Missed-call text-back fixes exactly that: every missed caller gets a text within seconds with your hours and how to reach you.</p>
-  <ul><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div><b>Instant text-back</b><span>Missed a call? The caller gets a friendly text right away.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><div><b>Hours on autopilot</b><span>The reply tells people when you’re open, so they come in.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></div><div><b>No lost customers</b><span>People who can’t reach you don’t move on to another barber.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><div><b>Leads on your phone</b><span>Name and number — as a text.</span></div></li></ul>
+  <h2>Mid-cut? Closed? The caller still gets an answer.</h2>
+  <p class="sub">Missed-call text-back replies to every missed caller within seconds, even when the shop is closed, so they know when to stop in.</p>
+  <ul><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg></div><div><b>Instant text-back</b><span>Missed a call? The caller gets a text right away.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><div><b>After-hours answer</b><span>Mondays, Sundays and evenings: callers hear back instead of reaching nothing.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14v11z"/></svg></div><div><b>Hours on demand</b><span>Callers get your hours and address without waiting.</span></div></li><li><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l1 2h3a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3l1-2zm-2 8v2h10v-2H7zm0 4v2h7v-2H7z"/></svg></div><div><b>Leads on your phone</b><span>Name, number and the question, as a text.</span></div></li></ul>
  </div>
  <div class="phone" role="img" aria-label="Sample text message conversation after a missed call"><div class="screen">
   <div class="top">Dino’s Barber Shop</div>
-  <div class="missed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Missed call · Mon 11:05 AM</div>
-  <div class="bub biz">Hi, this is Dino’s Barber Shop — sorry we missed your call! We’re open Tue–Sat 9 AM–7 PM, walk-ins welcome.</div><div class="bub me">Great, is anyone free around 5 today?</div><div class="bub biz">Come by anytime — we’ll take you as soon as a chair is free.</div>
+  <div class="missed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Missed call · Mon 12:10 PM</div>
+  <div class="bub biz">Hi, this is Dino’s Barber Shop — sorry we missed your call! We’re closed Mondays.</div><div class="bub me">Are you open tomorrow? Need a cut</div><div class="bub biz">Yes! Tuesday we open at 9 AM, walk-ins welcome. 1706 E 35th St.</div>
   <div class="tag">Sample conversation (illustration)</div>
  </div></div>
 </div></section>
 
-<section class="alt reviews" id="reviews"><div class="wrap">
- <div class="kicker">What customers say</div>
- <h2>Real customer reviews</h2>
- <p class="sub">Quotes are copied word-for-word from public reviews on a business listing (month shown).</p>
- <div class="grid c3"><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“He’s a master craftsman, and charges such a low price, that I simply can’t believe it’s been sustainable.”</blockquote><div class="who">Customer review · Jan 2026 · BestProsInTown listing</div></div><div class="card"><div class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></div><blockquote>“He does a great job and very fast. Nice to have such a good barber in the neighborhood.”</blockquote><div class="who">Customer review · Nov 2022 · BestProsInTown listing</div></div></div>
-</div></section>
-
 <section id="contact"><div class="wrap form-wrap">
  <div>
-  <div class="kicker">Get in touch</div>
-  <h2>Need a hand? Call or send a request.</h2>
-  <p class="sub">Call or walk in. 1706 E 35th St, Brooklyn.</p>
+  <div class="kicker">Visit or call</div>
+  <h2>Come by, call, or send a request.</h2>
+  <p class="sub">E 35th St, Brooklyn 11234.</p>
   <div class="info-list">
    <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></div><p><b>Call</b><span><a href="tel:+17187870087">(718) 787-0087</a></span></p></div>
-   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.5 2.5 0 0 1 0 5z"/></svg></div><p><b>Shop</b><span>1706 E 35th St, Brooklyn, NY 11234</span></p></div>
+   <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><p><b>Shop</b><span>1706 E 35th St, Brooklyn, NY 11234 · <a href="https://www.google.com/maps/search/?api=1&amp;query=Dino%27s+Barber+Shop+1706+E+35th+St%2C+Brooklyn%2C+NY+11234" target="_blank" rel="noopener">Open in Google Maps</a></span></p></div>
    <div><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.4l3.7 2.2-.9 1.4L11 13V7h2z"/></svg></div><p><b>Hours</b><span>Tue–Sat 9 AM–7 PM · Closed Sunday and Monday (per public listings; confirm with the shop).</span></p></div>
   </div>
  </div>
  <form class="mock" id="mock" autocomplete="off">
   <label>Your name<input type="text" placeholder="Full name"></label>
-  <div class="two">
-   <label>Mobile phone<input type="tel" placeholder="(555) 555-5555"></label>
-   <label>ZIP code<input type="text" inputmode="numeric" placeholder="112__"></label>
-  </div>
-  <label>What do you need?<select><option>Haircut</option><option>Haircut + beard</option><option>Question about hours</option></select></label>
-  <label>Tell us what’s going on<textarea rows="3" placeholder="A few words is fine"></textarea></label>
-  <button class="btn btn-brand" type="submit">Request service</button>
+  <label>Mobile phone<input type="tel" placeholder="(555) 555-5555"></label>
+  <label>What do you need?<select><option>Haircut</option><option>Fade</option><option>Beard trim</option><option>Shape-up</option><option>Kids’ cut</option><option>Not sure</option></select></label>
+  <label>Tell us a little more<textarea rows="3" placeholder="A few words is fine"></textarea></label>
+  <button class="btn btn-brand" type="submit">Send a message</button>
   <div class="demo-msg" id="demo-msg">Demo only — this form is not connected to anything. Please call (718) 787-0087.</div>
   <p class="note">Concept form for demonstration. Nothing you type here is sent or stored.</p>
  </form>
@@ -197,8 +213,8 @@ footer .demo{font-size:12.5px;color:#8b92a1;max-width:520px}
 </main>
 
 <footer><div class="wrap">
- <div><strong>Dino’s Barber Shop</strong><br>1706 E 35th St, Brooklyn, NY 11234 · <a href="tel:+17187870087">(718) 787-0087</a></div>
- <div class="demo">Demo concept prepared by Saul Almonte. Business details and review quotes are from public sources (public business listings: BestProsInTown, Chamber of Commerce, Fresha) and are subject to confirmation by the owner. This is not the official website of Dino’s Barber Shop.</div>
+ <div><strong>Dino&#x27;s Barber Shop</strong><br>1706 E 35th St, Brooklyn, NY 11234 · <a href="tel:+17187870087">(718) 787-0087</a></div>
+ <div class="demo">Demo concept prepared by Saul Almonte. Not the official website of Dino&#x27;s Barber Shop; the business has not endorsed it. Name, address, phone and hours are from public business listings and must be confirmed by the owner. Photos are stock placeholders.</div>
 </div></footer>
 <div class="callbar"><a class="btn btn-call" href="tel:+17187870087"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg> Call (718) 787-0087</a></div>
 <script>document.getElementById('mock').addEventListener('submit',function(e){e.preventDefault();document.getElementById('demo-msg').style.display='block';});</script>
